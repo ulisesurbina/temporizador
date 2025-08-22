@@ -1,12 +1,40 @@
-# React + Vite
+# Temporizador de 1 hora con tiempos de pausas
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este proyecto implementa un temporizador regresivo que inicia en **1 hora**, con posibilidad de **iniciar**, **pausar** y **detener** (lo cual resetea el temporizador y las pausas).
 
-Currently, two official plugins are available:
+## 🚀 Funcionalidades
+- Cuenta regresiva de **1 hora**.
+- Muestra el tiempo en formato **HH:MM:SS**.
+- Registro de marcas de **pausa** (visibles en pantalla).
+- Botón para **detener** (resetea el temporizador y las pausas.)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 📂 Estructura del proyecto
+El proyecto está desarrollado en **React JS** con **Vite** y tiene 2 ramas principales:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **`main`** → contiene la estructura básica del proyecto.  
+- **`dev`** → contiene la versión completa con todas las funcionalidades.
+
+---
+
+## 🔧 Instalación y ejecución
+
+```bash
+1. Clona el repositorio:
+   git clone https://github.com/ulisesurbina/temporizador.git
+
+2. Ingresa a la carpeta del proyecto:
+   cd temporizador
+
+3. Instala las dependencias:
+    npm install
+
+4. Para la versión completa del proyecto, cambia a la rama dev:
+    git checkout dev
+
+5. Inicializa el proyecto:
+    npm run dev
+
+
+
